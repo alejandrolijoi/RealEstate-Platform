@@ -2,4 +2,7 @@
   <Folder Name="/src/">
     <Project Path="src/RealEstate.API/RealEstate.API.csproj" />
   </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/RealEstate.API.Tests/RealEstate.API.Tests.csproj" />
+  </Folder>
 </Solution>

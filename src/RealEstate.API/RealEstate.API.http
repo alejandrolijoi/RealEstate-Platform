@@ -1,6 +1,16 @@
 @RealEstate.API_HostAddress = http://localhost:5015
 
-GET {{RealEstate.API_HostAddress}}/weatherforecast/
+GET {{RealEstate.API_HostAddress}}/api/v1/properties
 Accept: application/json
+
+###
+
+GET {{RealEstate.API_HostAddress}}/api/v1/properties?operation=sale&city=Buenos%20Aires&page=1&pageSize=20
+Accept: application/json
+
+###
+
+GET {{RealEstate.API_HostAddress}}/health/ready
+Accept: text/plain
 
 ###
