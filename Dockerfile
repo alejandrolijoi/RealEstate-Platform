@@ -7,7 +7,7 @@ RUN dotnet restore src/RealEstate.API/RealEstate.API.csproj
 COPY src/RealEstate.API/ src/RealEstate.API/
 RUN dotnet publish src/RealEstate.API/RealEstate.API.csproj -c Release --no-restore -o /app/publish /p:UseAppHost=false
 
-FROM mcr.microsoft.com/dotnet/aspnet:10.0 AS runtime
+FROM mcr.microsoft.com/dotnet/aspnet:11.0 AS runtime
 WORKDIR /app
 
 ENV ASPNETCORE_URLS=http://+:8080
